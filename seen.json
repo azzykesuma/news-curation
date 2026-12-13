@@ -1,12 +1,4 @@
 [
-  "https://vercel.com/changelog/typesafe-ais-jev-1-14-is-now-available-on-ai-gateway",
-  "https://simonwillison.net/2026/Oct/15/chirp-pong",
-  "https://simonwillison.net/2026/Oct/15/anthropic-tells-investors",
-  "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
-  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
-  "https://huggingface.co/blog/meta-muse-spark-open",
-  "https://huggingface.co/blog/flux-3",
-  "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.15",
   "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.14",
   "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.13",
   "https://github.com/vercel/next.js/releases/tag/v16.4.2",
@@ -998,5 +990,13 @@
   "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
   "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
   "https://simonwillison.net/2026/Dec/11/datasette-graphql",
-  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16"
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16",
+  "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+  "https://no-slop-ui.dev",
+  "https://www.tunbury.org/2026/12/02/zinc-fpga",
+  "https://github.com/McFredward/TableTop-Beamer",
+  "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling",
+  "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+  "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17"
 ]
