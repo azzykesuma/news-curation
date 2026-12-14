@@ -1,13 +1,4 @@
 [
-  "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.14",
-  "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.13",
-  "https://github.com/vercel/next.js/releases/tag/v16.4.2",
-  "https://github.com/cobanov/PS5LM",
-  "https://starskirmish.com/bench/v0-2",
-  "https://onlinelibrary.wiley.com/doi/epdf/10.1002/aaai.70113",
-  "https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15",
-  "https://rstation.ai",
-  "https://www.theguardian.com/technology/2026/oct/13/ai-companies-rushed-workers-fallout",
   "https://github.com/awslabs/aidlc-workflows",
   "https://www.sandordargo.com/blog/2026/09/30/cpp26-debugging",
   "https://www.mercor.com/research/labor-index/benchmark-map",
@@ -998,5 +989,14 @@
   "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling",
   "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
   "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17"
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17",
+  "https://vurt.org/articles/leaving-canonical",
+  "https://www.sid.ai/research/llm-output-vs-human-text",
+  "https://www.air.security/blog-posts/ai-hulud",
+  "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+  "https://status.hashicorp.com",
+  "https://css-tricks.com/css-random-cache",
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18"
 ]
