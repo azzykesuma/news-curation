@@ -1,11 +1,4 @@
 [
-  "https://vercel.com/changelog/send-feedback-from-vercel-mcp",
-  "https://vercel.com/blog/how-vercel-agent-accesses-production-safely",
-  "https://vercel.com/changelog/deployments-now-show-build-cache-size",
-  "https://vercel.com/changelog/vercel-connect-adds-managed-stripe-api-keys",
-  "https://vercel.com/blog/how-interfaze-serves-50-million-requests-a-month-on-vercel",
-  "https://vercel.com/changelog/send-feedback-from-vercel-cli",
-  "https://vercel.com/changelog/kimi-k3-1-pro-and-kimi-k3-1-pro-highspeed-are-available-now-in-ai-gateway",
   "https://smashingmagazine.com/2026/10/accordion-icons-which-work-best",
   "https://simonwillison.net/2026/Oct/23/quick-study-painter",
   "https://simonwillison.net/2026/Oct/23/kimi-k31-pro",
@@ -998,5 +991,12 @@
   "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
   "https://simonwillison.net/2026/Dec/19/datasette-io",
   "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27"
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
+  "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+  "https://colinhacks.com/essays/typescript-content-mappers",
+  "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+  "https://github.com/ktataa/patchbay",
+  "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28"
 ]
