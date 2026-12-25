@@ -1,13 +1,4 @@
 [
-  "https://vercel.com/changelog/vercel-agent-sessions-now-cost-67-percent-less",
-  "https://vercel.com/changelog/harness-agent-image-inputs",
-  "https://css-tricks.com/whats-important-19",
-  "https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge",
-  "https://huggingface.co/blog/LiquidAI/lfm3",
-  "https://huggingface.co/blog/allenai/novelty-bench",
-  "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.29",
-  "https://github.com/ZigEmbeddedGroup/microzig/blob/main/CODE_OF_CONDUCT.md",
-  "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning",
   "https://lemire.me/blog/2026/10/26/billion-query-per-second-lookup-tables-in-c",
   "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
   "https://www.niemanlab.org/2026/10/the-new-york-times-is-adding-more-ai-features-to-its-cooking-app-and-users-arent-thrilled",
@@ -998,5 +989,14 @@
   "https://simonwillison.net/2026/Dec/23/datasette-edit",
   "https://simonwillison.net/2026/Dec/23/boris-cherny",
   "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34",
-  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33"
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
+  "https://github.com/margelo/nitro-ui",
+  "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab",
+  "https://wikimile.com",
+  "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+  "https://vercel.com/blog/nitro-v3-on-vercel",
+  "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+  "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+  "https://simonwillison.net/2026/Dec/24/dbshare-town",
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35"
 ]
