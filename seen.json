@@ -1,10 +1,4 @@
 [
-  "https://labs.ycombinator.com/projects/games/index.html",
-  "https://www.penligent.ai/hackinglabs/cve-2026-98432",
-  "https://cormacmccarthy.lib.utk.edu",
-  "https://github.com/mottopanikeiku/doomformer",
-  "https://vercel.com/changelog/strix-now-supports-vercel-ai-gateway",
-  "https://vercel.com/changelog/improved-ip-geolocation-data",
   "https://vercel.com/changelog/vercel-flags-starts-7x-faster-and-no-longer-extends-function-duration",
   "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
   "https://vercel.com/changelog/vercel-connect-adds-webhook-triggers-for-more-providers",
@@ -998,5 +992,11 @@
   "https://simonwillison.net/2026/Dec/27/git-repos-static",
   "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
   "https://simonwillison.net/2026/Dec/27/hn-51072289",
-  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38"
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
+  "https://lamaterial.com/p/x2-six-flags-investigation",
+  "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+  "https://foal.neocities.org/post/llm_programming",
+  "https://fastapi.tiangolo.com/tutorial/mcp",
+  "https://david.alvarezrosa.com/posts/exploring-cpu-caches",
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39"
 ]
