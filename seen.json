@@ -1,15 +1,4 @@
 [
-  "https://vercel.com/changelog/vercel-flags-starts-7x-faster-and-no-longer-extends-function-duration",
-  "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
-  "https://vercel.com/changelog/vercel-connect-adds-webhook-triggers-for-more-providers",
-  "https://vercel.com/changelog/block-ai-crawlers-and-assistants-independently-with-managed-rules",
-  "https://vercel.com/changelog/vercel-plugin-is-now-available-in-antigravity",
-  "https://vercel.com/changelog/mistral-large-4-updated-weights-and-lower-pricing-on-ai-gateway",
-  "https://css-tricks.com/the-frankenstein-table",
-  "https://simonwillison.net/2026/Oct/29/api-credits",
-  "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world",
-  "https://simonwillison.net/2026/Oct/29/ben-hylak",
-  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
   "https://huggingface.co/blog/announcing-project-protostar",
   "https://huggingface.co/blog/mistral-large4",
   "https://huggingface.co/blog/anydecisionmodel",
@@ -998,5 +987,16 @@
   "https://foal.neocities.org/post/llm_programming",
   "https://fastapi.tiangolo.com/tutorial/mcp",
   "https://david.alvarezrosa.com/posts/exploring-cpu-caches",
-  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39"
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
+  "https://github.com/colombo-77/trapman",
+  "https://www.pnas.org/doi/10.1073/pnas.2625657124",
+  "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+  "https://buildwithchorus.com/review",
+  "https://kantiai.com",
+  "https://ozgurakkurt.com/blog/cpp-build-system",
+  "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing",
+  "https://simonwillison.net/2026/Dec/30/jarvis",
+  "https://simonwillison.net/2026/Dec/30/amos-wenger",
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40"
 ]
