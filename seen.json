@@ -1,11 +1,4 @@
 [
-  "https://huggingface.co/blog/announcing-project-protostar",
-  "https://huggingface.co/blog/mistral-large4",
-  "https://huggingface.co/blog/anydecisionmodel",
-  "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.32",
-  "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.31",
-  "https://frvr.com/blog/news/openai-ceo-sam-altman-says-its-terrible-to-have-everybody-have-a-bunch-of-the-worlds-limited-supply-of-dram-instead-of-shoving-it-all-in-datacentres",
-  "https://github.com/Millillion/lasm",
   "https://lucaskostka.com/posts/ai-challenges-more-than-devs",
   "https://sketch.wakeshift.ai/games/q5ucru",
   "https://catcopter.com",
@@ -998,5 +991,12 @@
   "https://simonwillison.net/2026/Dec/30/jarvis",
   "https://simonwillison.net/2026/Dec/30/amos-wenger",
   "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
-  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40"
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40",
+  "https://www.jonathanlhuang.com/llms",
+  "https://imgur.com/a/3YQon9a",
+  "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+  "https://github.com/dndx/phantun",
+  "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+  "https://simonwillison.net/2026/Dec/30/helen-toner",
+  "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41"
 ]
